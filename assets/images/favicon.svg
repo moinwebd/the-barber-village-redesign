@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#17130f"/>
+  <g transform="translate(22 8)">
+    <rect x="0" y="0" width="20" height="48" rx="9" fill="#fdfaf3"/>
+    <clipPath id="poleClip"><rect x="0" y="0" width="20" height="48" rx="9"/></clipPath>
+    <g clip-path="url(#poleClip)">
+      <path d="M-8 4 L28 -8 L28 0 L-8 12 Z" fill="#b3271e"/>
+      <path d="M-8 20 L28 8 L28 16 L-8 28 Z" fill="#b3271e"/>
+      <path d="M-8 36 L28 24 L28 32 L-8 44 Z" fill="#b3271e"/>
+      <path d="M-8 52 L28 40 L28 48 L-8 60 Z" fill="#b3271e"/>
+    </g>
+    <rect x="6" y="48" width="8" height="6" fill="#a8822a"/>
+  </g>
+</svg>
